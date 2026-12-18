@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://k2whaugk54vo"]
 
 [ext_resource type="Script" uid="uid://bdy26larfj8f7" path="res://scripts/melee.gd" id="1_gt438"]
-[ext_resource type="PackedScene" uid="uid://um1pw47lfuvj" path="res://melee_bullet.tscn" id="2_bg0yx"]
+[ext_resource type="PackedScene" uid="uid://um1pw47lfuvj" path="res://scenes/melee_bullet.tscn" id="2_bg0yx"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_bg0yx"]
 

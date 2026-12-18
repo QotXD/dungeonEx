@@ -42,6 +42,8 @@ func attack():
 		return
 
 	var hit = melee_bullet.instantiate()
+	hit.damage = 2.0 * player.damage_multiplier
+	hit.scale *= player.melee_size_multiplier
 	get_tree().root.add_child(hit)
 	hit.global_transform = global_transform
 	hit.global_transform.origin += -global_transform.basis.z * melee_reach

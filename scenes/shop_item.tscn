@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://bgkday2p7muk"]
+
+[ext_resource type="Script" uid="uid://cu8xmwbxjcxf" path="res://scripts/shop_item.gd" id="1_btjjm"]
+[ext_resource type="Resource" uid="uid://muoj5arokk02" path="res://items/test_item.tres" id="2_6gmg1"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_f3wdq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gmn08"]
+
+[node name="Shop_item" type="StaticBody3D" unique_id=89450945]
+collision_mask = 8
+script = ExtResource("1_btjjm")
+item = ExtResource("2_6gmg1")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1689063751]
+mesh = SubResource("BoxMesh_f3wdq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=147252065]
+shape = SubResource("BoxShape3D_gmn08")
+
+[node name="PriceLabel" type="Label3D" parent="." unique_id=936293445]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4883747, 1.0344236, 0.96673465)
+no_depth_test = true
+font_size = 100
+
+[node name="ItemVisual" type="Sprite3D" parent="." unique_id=1422003431]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.96123385, 0)

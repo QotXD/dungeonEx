@@ -6,6 +6,9 @@ extends Node3D
 @onready var muzzle = $Muzzle
 @onready var fire_timer = $FireRateTimer
 
+@export var base_damage := 1.0
+@onready var base_wait: float = fire_timer.wait_time
+
 var player: Node3D
 
 func _ready():
@@ -41,8 +44,8 @@ func _handle_aiming():
 func shoot():
 	if bullet == null:
 		return
-		
-	var bullet = bullet.instantiate()
-	get_tree().root.add_child(bullet)
-	bullet.global_transform = muzzle.global_transform
-	fire_timer.start()
+	var new_bullet = bullet.instantiate()
+	new_bullet.damage = base_damage * player.damage_multiplier
+	get_tree().root.add_child(new_bullet)
+	new_bullet.global_transform = muzzle.global_transform
+	fire_timer.start(base_wait / player.fire_rate_multiplier)

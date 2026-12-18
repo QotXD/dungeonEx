@@ -3,7 +3,7 @@ extends Area3D
 @export var speed: float = 10.0 
 @export var lifetime: float = 3.0 
 
-const BULLET_DAMAGE = 1.0
+var damage := 1.0
 
 func _ready():
 	get_tree().create_timer(lifetime).timeout.connect(queue_free)
@@ -14,12 +14,12 @@ func _physics_process(delta):
 
 #no self damage
 func _on_body_entered(body):
-	if body.is_in_group("Player"):
+	if body.is_in_group("player"):
 		return
 		
 	# enemy damage
 	if body.has_method("take_damage"):
-		body.take_damage(BULLET_DAMAGE) 
+		body.take_damage(damage) 
 		
 
 	queue_free()

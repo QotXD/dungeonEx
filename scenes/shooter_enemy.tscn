@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://we3ut24irxm7"]
+
+[ext_resource type="PackedScene" uid="uid://dgehp7y1jvby4" path="res://scenes/enemy.tscn" id="1_id4l2"]
+[ext_resource type="Script" uid="uid://d17jsw21lag0b" path="res://scenes/shooter_enemy.gd" id="2_ve5yo"]
+[ext_resource type="PackedScene" uid="uid://dsf5rmiehop5g" path="res://scenes/enemy_bullet.tscn" id="3_ena3m"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u66n6"]
+albedo_color = Color(1, 0.3037489, 0.4912417, 1)
+
+[node name="Enemy" unique_id=712027545 instance=ExtResource("1_id4l2")]
+script = ExtResource("2_ve5yo")
+bullet_scene = ExtResource("3_ena3m")
+preferred_range = 4.0
+fire_interval = 1.8
+shot_height = 0.4
+
+[node name="MeshInstance3D" parent="." index="0" unique_id=1923156255]
+material_override = SubResource("StandardMaterial3D_u66n6")

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cdgkdwg2su28k"]
+
+[ext_resource type="PackedScene" uid="uid://dgehp7y1jvby4" path="res://scenes/enemy.tscn" id="1_efnuu"]
+[ext_resource type="Script" uid="uid://bh1518ofswhvi" path="res://scripts/charger_enemy.gd" id="2_rvwg5"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7p1mj"]
+albedo_color = Color(1, 0.37269825, 0, 1)
+
+[sub_resource type="PrismMesh" id="PrismMesh_7p1mj"]
+
+[node name="Enemy" unique_id=712027545 instance=ExtResource("1_efnuu")]
+script = ExtResource("2_rvwg5")
+trigger_range = 5.0
+windup_time = 0.6
+dash_time = 0.4
+dash_speed = 8.0
+recover_time = 0.9
+
+[node name="MeshInstance3D" parent="." index="0" unique_id=1923156255]
+material_override = SubResource("StandardMaterial3D_7p1mj")
+mesh = SubResource("PrismMesh_7p1mj")

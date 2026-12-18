@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://4lk08jbsmvwu"]
 
 [ext_resource type="Script" uid="uid://d1qo4y15rf1f7" path="res://scripts/area.gd" id="1_4ebh1"]
-[ext_resource type="PackedScene" uid="uid://dgehp7y1jvby4" path="res://enemy.tscn" id="5_t1wup"]
 [ext_resource type="Script" uid="uid://di3ooxsuchpr2" path="res://scripts/area_generator.gd" id="6_ekwld"]
 [ext_resource type="PackedScene" uid="uid://qk1y6qp8x7sb" path="res://blocks/voxelBlock.tscn" id="6_lilin"]
 [ext_resource type="PackedScene" uid="uid://dyo8wr84kfq6f" path="res://blocks/box.tscn" id="6_qiogf"]
-[ext_resource type="PackedScene" uid="uid://d7xf6cyb488y" path="res://pickup_health.tscn" id="7_ekwld"]
-[ext_resource type="PackedScene" uid="uid://h8hfryihgh6g" path="res://pickup_coin.tscn" id="7_rkj8r"]
+[ext_resource type="PackedScene" uid="uid://d7xf6cyb488y" path="res://scenes/pickup_health.tscn" id="7_ekwld"]
+[ext_resource type="PackedScene" uid="uid://h8hfryihgh6g" path="res://scenes/pickup_coin.tscn" id="7_rkj8r"]
+[ext_resource type="PackedScene" uid="uid://we3ut24irxm7" path="res://scenes/shooter_enemy.tscn" id="8_ekwld"]
 [ext_resource type="Script" uid="uid://b8p8jsfetsyd6" path="res://scripts/exit_point.gd" id="8_rkj8r"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_b2ksm"]
@@ -32,7 +32,7 @@ subsurf_scatter_transmittance_color = Color(0.85882354, 0.101960786, 0, 1)
 
 [node name="Area" type="Node3D" unique_id=2140720733]
 script = ExtResource("1_4ebh1")
-next_area_path = "res://areas/area.tscn"
+next_area_path = "res://areas/areaShop.tscn"
 
 [node name="Blocks" type="Node3D" parent="." unique_id=2069672048]
 script = ExtResource("6_ekwld")
@@ -781,15 +781,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.678046, 0.4204955, 5.98014)
 [node name="VoxelBlock3" parent="." unique_id=1773188620 instance=ExtResource("6_lilin")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.278244, 0.7137351, 4.177472)
 
-[node name="Enemy" parent="." unique_id=712027545 groups=["enemy"] instance=ExtResource("5_t1wup")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.602001, 0.7975, 8.64542)
-
-[node name="Enemy2" parent="." unique_id=317374289 groups=["enemy"] instance=ExtResource("5_t1wup")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8190165, 0.7975, 8.573808)
-
-[node name="Enemy3" parent="." unique_id=1577994111 groups=["enemy"] instance=ExtResource("5_t1wup")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.625855, 0.7975, 1.6139917)
-
 [node name="BreakableBox" parent="." unique_id=1047809777 instance=ExtResource("6_qiogf")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 8.969786, 0.7499995, 7.0405073)
 coin_scene = ExtResource("7_rkj8r")
@@ -819,5 +810,11 @@ health_scene = ExtResource("7_ekwld")
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 5.8489428, 0.75, 8.91545)
 coin_scene = ExtResource("7_rkj8r")
 health_scene = ExtResource("7_ekwld")
+
+[node name="Enemy" parent="." unique_id=712027545 instance=ExtResource("8_ekwld")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.64143, 0.7975, 8.031719)
+
+[node name="Enemy2" parent="." unique_id=1836035681 instance=ExtResource("8_ekwld")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.343252, 0.7975, 1.8710003)
 
 [connection signal="body_entered" from="ExitPoint" to="ExitPoint" method="_on_body_entered"]

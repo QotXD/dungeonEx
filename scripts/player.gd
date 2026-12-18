@@ -6,9 +6,14 @@ const JUMP_VELOCITY = 4.0
 const FALL_GRAVITY_MULT = 1.2
 const LOW_JUMP_GRAVITY_MULT = 3.2
 
-#HEALTH STATS
-const MAX_HEALTH = 10
-var health = MAX_HEALTH
+#STATS
+var max_health := 10.0
+var health := max_health
+
+var damage_multiplier := 1.0
+var fire_rate_multiplier := 1.0
+var melee_size_multiplier := 1.0
+
 @export var iframe_duration: float = 0.5 # Seconds invincible after hit
 var is_invincible: bool = false
 
@@ -16,14 +21,30 @@ var is_invincible: bool = false
 var knockback_velocity: Vector3 = Vector3.ZERO
 @export var knockback_decay: float = 25.0 # How fast knockback force stops
 
-#DAMAGE STATS
-const DAMAGE = 3.5
-const ATTACK_SPEED = 1.0
-const CRITICAL_DAMAGE = 2.0
-const CRITICAL_CHANCE = 1.0
 
 #MONEY
 var coins := 0
+func spend_coins(amount: int) -> bool:
+	if coins < amount:
+		return false
+	coins -= amount
+	update_coin_ui()
+	return true
+	
+#SHOPPING
+func apply_upgrade(stat: ItemData.Stat, amount: float) -> void:
+	match stat:
+		ItemData.Stat.MAX_HEALTH:
+			max_health += amount
+			health += amount
+			$HealthBar.max_value = max_health
+			update_health_ui()
+		ItemData.Stat.DAMAGE:
+			damage_multiplier += amount
+		ItemData.Stat.FIRE_RATE:
+			fire_rate_multiplier += amount
+		ItemData.Stat.MELEE_SIZE:
+			melee_size_multiplier += amount
 
 #RETRY
 var is_dead := false
@@ -34,14 +55,14 @@ var is_dead := false
 func _ready() -> void:
 	update_health_ui()
 	update_coin_ui()
-	$HealthBar.max_value = MAX_HEALTH
+	$HealthBar.max_value = max_health
 	
 func update_health_ui():
 	set_health_label()
 	set_health_bar()
 	
 func heal(amount: float) -> void:
-	health = min(health + amount, MAX_HEALTH)
+	health = min(health + amount, max_health)
 	update_health_ui()
 	
 func set_health_label() -> void:

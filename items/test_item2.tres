@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://5ncebvjkd2sd"]
+
+[ext_resource type="Texture2D" uid="uid://dk71kfvcu0784" path="res://sprites/fish.png" id="1_4iokb"]
+[ext_resource type="Script" uid="uid://bmw0nsps4mmx3" path="res://scripts/item_data.gd" id="1_8j74w"]
+
+[resource]
+script = ExtResource("1_8j74w")
+item_name = "fish"
+icon = ExtResource("1_4iokb")
+amount = 10.0
+metadata/_custom_type_script = "uid://bmw0nsps4mmx3"
