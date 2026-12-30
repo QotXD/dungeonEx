@@ -43,704 +43,1364 @@ voxel_block = ExtResource("3_jhpvg")
 [node name="VoxelBlock" parent="Blocks" unique_id=704057185 instance=ExtResource("3_jhpvg")]
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72050" parent="Blocks" unique_id=1299268606 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215360" parent="Blocks" unique_id=1096080087 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72051" parent="Blocks" unique_id=663431122 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215361" parent="Blocks" unique_id=290720592 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72052" parent="Blocks" unique_id=1547758577 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215362" parent="Blocks" unique_id=2012321931 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72053" parent="Blocks" unique_id=496320850 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215363" parent="Blocks" unique_id=1234190582 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72054" parent="Blocks" unique_id=1318758293 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215364" parent="Blocks" unique_id=2060090702 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72055" parent="Blocks" unique_id=713315576 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215365" parent="Blocks" unique_id=141829041 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72056" parent="Blocks" unique_id=1807903022 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215366" parent="Blocks" unique_id=1653002815 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72057" parent="Blocks" unique_id=1037927880 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215367" parent="Blocks" unique_id=1692111676 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72058" parent="Blocks" unique_id=195141892 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215368" parent="Blocks" unique_id=4592158 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 9)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72059" parent="Blocks" unique_id=597900928 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215369" parent="Blocks" unique_id=431645620 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215370" parent="Blocks" unique_id=536595383 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215371" parent="Blocks" unique_id=912093276 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215372" parent="Blocks" unique_id=1020222766 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215373" parent="Blocks" unique_id=2024020508 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215374" parent="Blocks" unique_id=39941870 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72060" parent="Blocks" unique_id=20114765 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215375" parent="Blocks" unique_id=1789524362 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72061" parent="Blocks" unique_id=724546554 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215376" parent="Blocks" unique_id=1594519195 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 2)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72062" parent="Blocks" unique_id=1637134119 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215377" parent="Blocks" unique_id=92309238 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 3)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72063" parent="Blocks" unique_id=922160007 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215378" parent="Blocks" unique_id=691746249 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 4)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72064" parent="Blocks" unique_id=2087901056 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215379" parent="Blocks" unique_id=714697446 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 5)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72065" parent="Blocks" unique_id=558043414 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215380" parent="Blocks" unique_id=2070565871 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 6)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72066" parent="Blocks" unique_id=1724399915 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215381" parent="Blocks" unique_id=1196908859 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 7)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72067" parent="Blocks" unique_id=1727220247 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215382" parent="Blocks" unique_id=412402451 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 8)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72068" parent="Blocks" unique_id=220445896 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215383" parent="Blocks" unique_id=417156377 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 9)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72069" parent="Blocks" unique_id=1172379024 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215384" parent="Blocks" unique_id=961776220 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215385" parent="Blocks" unique_id=219244995 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215386" parent="Blocks" unique_id=1624450709 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215387" parent="Blocks" unique_id=2138653935 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215388" parent="Blocks" unique_id=871257019 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215389" parent="Blocks" unique_id=89032258 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72070" parent="Blocks" unique_id=369027567 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215390" parent="Blocks" unique_id=1700852450 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 1)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72071" parent="Blocks" unique_id=2014329171 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215391" parent="Blocks" unique_id=1009927011 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 2)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72072" parent="Blocks" unique_id=920790551 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215392" parent="Blocks" unique_id=2137500757 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 3)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72073" parent="Blocks" unique_id=1849475900 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215393" parent="Blocks" unique_id=1039024568 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 4)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72074" parent="Blocks" unique_id=1106539704 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215394" parent="Blocks" unique_id=539903946 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 5)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72075" parent="Blocks" unique_id=1580329887 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215395" parent="Blocks" unique_id=708196218 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 6)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72076" parent="Blocks" unique_id=297597215 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215396" parent="Blocks" unique_id=962712214 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 7)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72077" parent="Blocks" unique_id=403567927 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215397" parent="Blocks" unique_id=1659063064 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 8)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72078" parent="Blocks" unique_id=380596782 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215398" parent="Blocks" unique_id=543095107 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 9)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72079" parent="Blocks" unique_id=1119112444 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215399" parent="Blocks" unique_id=1864285734 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215400" parent="Blocks" unique_id=1461982128 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215401" parent="Blocks" unique_id=1269273964 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215402" parent="Blocks" unique_id=437596590 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215403" parent="Blocks" unique_id=1824352625 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215404" parent="Blocks" unique_id=375703379 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72080" parent="Blocks" unique_id=1916937428 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215405" parent="Blocks" unique_id=1064962098 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 1)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72081" parent="Blocks" unique_id=2098721891 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215406" parent="Blocks" unique_id=1650342546 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 2)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72082" parent="Blocks" unique_id=1294048315 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215407" parent="Blocks" unique_id=960765291 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 3)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72083" parent="Blocks" unique_id=2112792274 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215408" parent="Blocks" unique_id=1096334953 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 4)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72084" parent="Blocks" unique_id=861525553 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215409" parent="Blocks" unique_id=1899848480 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 5)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72085" parent="Blocks" unique_id=225463054 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215410" parent="Blocks" unique_id=1457447975 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 6)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72086" parent="Blocks" unique_id=147644174 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215411" parent="Blocks" unique_id=712198630 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 7)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72087" parent="Blocks" unique_id=122232176 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215412" parent="Blocks" unique_id=1806407409 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 8)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72088" parent="Blocks" unique_id=1835839585 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215413" parent="Blocks" unique_id=1446320727 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 9)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72089" parent="Blocks" unique_id=811936858 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215414" parent="Blocks" unique_id=1560284609 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215415" parent="Blocks" unique_id=407256943 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215416" parent="Blocks" unique_id=310051467 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215417" parent="Blocks" unique_id=496622015 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215418" parent="Blocks" unique_id=464487736 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215419" parent="Blocks" unique_id=130925996 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72090" parent="Blocks" unique_id=634187211 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215420" parent="Blocks" unique_id=1368408526 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 1)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72091" parent="Blocks" unique_id=164911440 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215421" parent="Blocks" unique_id=1358617312 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 2)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72092" parent="Blocks" unique_id=681769096 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215422" parent="Blocks" unique_id=26005040 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 3)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72093" parent="Blocks" unique_id=454280101 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215423" parent="Blocks" unique_id=1790540414 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 4)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72094" parent="Blocks" unique_id=2054156664 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215424" parent="Blocks" unique_id=71510788 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 5)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72095" parent="Blocks" unique_id=1076879782 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215425" parent="Blocks" unique_id=484272170 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 6)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72096" parent="Blocks" unique_id=1738826904 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215426" parent="Blocks" unique_id=1011672116 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 7)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72097" parent="Blocks" unique_id=1023493173 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215427" parent="Blocks" unique_id=603183295 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 8)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72098" parent="Blocks" unique_id=1109324140 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215428" parent="Blocks" unique_id=1179271754 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 9)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72099" parent="Blocks" unique_id=890107391 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215429" parent="Blocks" unique_id=1716537499 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215430" parent="Blocks" unique_id=1523764240 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215431" parent="Blocks" unique_id=1907956680 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215432" parent="Blocks" unique_id=2142566082 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215433" parent="Blocks" unique_id=1869519189 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215434" parent="Blocks" unique_id=1263379519 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72100" parent="Blocks" unique_id=878519502 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215435" parent="Blocks" unique_id=1610242703 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72101" parent="Blocks" unique_id=1048438199 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215436" parent="Blocks" unique_id=838498675 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 2)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72102" parent="Blocks" unique_id=638754568 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215437" parent="Blocks" unique_id=328831279 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 3)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72103" parent="Blocks" unique_id=625867126 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215438" parent="Blocks" unique_id=197591077 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 4)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72104" parent="Blocks" unique_id=14206577 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215439" parent="Blocks" unique_id=1850275151 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 5)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72105" parent="Blocks" unique_id=9637404 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215440" parent="Blocks" unique_id=307667211 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 6)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72106" parent="Blocks" unique_id=316890714 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215441" parent="Blocks" unique_id=1316717102 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 7)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72107" parent="Blocks" unique_id=70777142 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215442" parent="Blocks" unique_id=1420497591 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 8)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72108" parent="Blocks" unique_id=148834929 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215443" parent="Blocks" unique_id=256775408 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 9)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72109" parent="Blocks" unique_id=107789546 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215444" parent="Blocks" unique_id=985785278 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215445" parent="Blocks" unique_id=270332542 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215446" parent="Blocks" unique_id=1482570943 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215447" parent="Blocks" unique_id=1168317953 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215448" parent="Blocks" unique_id=1861395034 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215449" parent="Blocks" unique_id=677697991 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72110" parent="Blocks" unique_id=521957137 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215450" parent="Blocks" unique_id=1454346029 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 2, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72111" parent="Blocks" unique_id=1337689578 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215451" parent="Blocks" unique_id=1105789472 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72112" parent="Blocks" unique_id=803636175 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215452" parent="Blocks" unique_id=1862829397 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 4, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72113" parent="Blocks" unique_id=1383300859 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215453" parent="Blocks" unique_id=1553257299 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72114" parent="Blocks" unique_id=1038850078 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215454" parent="Blocks" unique_id=1055795443 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 1)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72115" parent="Blocks" unique_id=178768800 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215455" parent="Blocks" unique_id=1455267094 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 2)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72116" parent="Blocks" unique_id=473851748 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215456" parent="Blocks" unique_id=945501018 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 3)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72117" parent="Blocks" unique_id=891840010 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215457" parent="Blocks" unique_id=1004544235 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 4)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72118" parent="Blocks" unique_id=981851144 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215458" parent="Blocks" unique_id=1185304924 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 5)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72119" parent="Blocks" unique_id=1503663116 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215459" parent="Blocks" unique_id=2090226745 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 6)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72120" parent="Blocks" unique_id=579141666 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215460" parent="Blocks" unique_id=74455538 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 7)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72121" parent="Blocks" unique_id=2069732550 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215461" parent="Blocks" unique_id=1456270793 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 8)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72122" parent="Blocks" unique_id=986354554 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215462" parent="Blocks" unique_id=1634624633 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 9)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72123" parent="Blocks" unique_id=1441834573 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215463" parent="Blocks" unique_id=332460768 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215464" parent="Blocks" unique_id=456142678 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215465" parent="Blocks" unique_id=2011357082 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215466" parent="Blocks" unique_id=953364733 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215467" parent="Blocks" unique_id=1980535052 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215468" parent="Blocks" unique_id=1206043075 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72124" parent="Blocks" unique_id=1953922292 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215469" parent="Blocks" unique_id=1286560592 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72125" parent="Blocks" unique_id=403969201 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215470" parent="Blocks" unique_id=966480199 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 3, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72126" parent="Blocks" unique_id=1517932476 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215471" parent="Blocks" unique_id=1641334393 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 4, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72127" parent="Blocks" unique_id=713868018 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215472" parent="Blocks" unique_id=807702135 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72128" parent="Blocks" unique_id=187414864 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215473" parent="Blocks" unique_id=840547794 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 1)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72129" parent="Blocks" unique_id=43424857 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215474" parent="Blocks" unique_id=915746375 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 2)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72130" parent="Blocks" unique_id=2056385139 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215475" parent="Blocks" unique_id=685673826 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 3)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72131" parent="Blocks" unique_id=1049884786 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215476" parent="Blocks" unique_id=1433967704 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 4)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72132" parent="Blocks" unique_id=256289515 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215477" parent="Blocks" unique_id=1457953797 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 5)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72133" parent="Blocks" unique_id=146687440 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215478" parent="Blocks" unique_id=834286008 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 6)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72134" parent="Blocks" unique_id=865574780 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215479" parent="Blocks" unique_id=1873429393 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 7)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72135" parent="Blocks" unique_id=985399830 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215480" parent="Blocks" unique_id=1762134853 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 8)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72136" parent="Blocks" unique_id=1259667142 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215481" parent="Blocks" unique_id=889485517 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 9)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72137" parent="Blocks" unique_id=905243537 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215482" parent="Blocks" unique_id=1149324245 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215483" parent="Blocks" unique_id=2019710319 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215484" parent="Blocks" unique_id=85910952 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215485" parent="Blocks" unique_id=1025381312 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215486" parent="Blocks" unique_id=277849288 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215487" parent="Blocks" unique_id=1248719813 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72138" parent="Blocks" unique_id=1946186593 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215488" parent="Blocks" unique_id=459058119 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 2, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72139" parent="Blocks" unique_id=537385747 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215489" parent="Blocks" unique_id=725746966 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72140" parent="Blocks" unique_id=2033283141 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215490" parent="Blocks" unique_id=1792143087 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72141" parent="Blocks" unique_id=1523764336 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215491" parent="Blocks" unique_id=1455398000 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72142" parent="Blocks" unique_id=2053731916 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215492" parent="Blocks" unique_id=1786928518 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 1)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72143" parent="Blocks" unique_id=547565083 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215493" parent="Blocks" unique_id=694876494 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 2)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72144" parent="Blocks" unique_id=942551681 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215494" parent="Blocks" unique_id=532725220 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 3)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72145" parent="Blocks" unique_id=2136840570 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215495" parent="Blocks" unique_id=244099607 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 4)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72146" parent="Blocks" unique_id=545167220 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215496" parent="Blocks" unique_id=184639944 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 5)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72147" parent="Blocks" unique_id=1825353811 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215497" parent="Blocks" unique_id=83085038 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 6)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72148" parent="Blocks" unique_id=300978357 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215498" parent="Blocks" unique_id=1073829002 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 7)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72149" parent="Blocks" unique_id=487218284 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215499" parent="Blocks" unique_id=1383250786 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 8)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72150" parent="Blocks" unique_id=394635633 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215500" parent="Blocks" unique_id=1484489264 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 9)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72151" parent="Blocks" unique_id=181857968 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215501" parent="Blocks" unique_id=1327774055 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215502" parent="Blocks" unique_id=1947861434 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215503" parent="Blocks" unique_id=216139444 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215504" parent="Blocks" unique_id=1929085158 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215505" parent="Blocks" unique_id=947817474 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215506" parent="Blocks" unique_id=626128530 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 1, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72152" parent="Blocks" unique_id=694765115 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215507" parent="Blocks" unique_id=727591238 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 2, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72153" parent="Blocks" unique_id=1130477006 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215508" parent="Blocks" unique_id=1285000485 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 3, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72154" parent="Blocks" unique_id=641696471 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215509" parent="Blocks" unique_id=1852731078 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 4, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72155" parent="Blocks" unique_id=1945544210 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215510" parent="Blocks" unique_id=783112428 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72156" parent="Blocks" unique_id=1972986534 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215511" parent="Blocks" unique_id=1060474096 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 1)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72157" parent="Blocks" unique_id=254403013 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215512" parent="Blocks" unique_id=1080902982 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 2)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72158" parent="Blocks" unique_id=1665859039 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215513" parent="Blocks" unique_id=1339044281 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 3)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72159" parent="Blocks" unique_id=1996657381 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215514" parent="Blocks" unique_id=1214250292 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 4)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72160" parent="Blocks" unique_id=238423199 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215515" parent="Blocks" unique_id=376045069 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 5)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72161" parent="Blocks" unique_id=1283621046 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215516" parent="Blocks" unique_id=77990601 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 6)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72162" parent="Blocks" unique_id=1559528486 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215517" parent="Blocks" unique_id=548467912 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 7)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72163" parent="Blocks" unique_id=149170388 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215518" parent="Blocks" unique_id=393148983 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 8)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72164" parent="Blocks" unique_id=435747161 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215519" parent="Blocks" unique_id=667619650 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 9)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72165" parent="Blocks" unique_id=2141699047 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215520" parent="Blocks" unique_id=27979219 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215521" parent="Blocks" unique_id=2063728474 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215522" parent="Blocks" unique_id=277142709 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215523" parent="Blocks" unique_id=1249487975 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215524" parent="Blocks" unique_id=594438817 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215525" parent="Blocks" unique_id=1719095937 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72166" parent="Blocks" unique_id=1554850164 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215526" parent="Blocks" unique_id=109247647 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 2, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72167" parent="Blocks" unique_id=1780315915 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215527" parent="Blocks" unique_id=1626509307 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72168" parent="Blocks" unique_id=906433200 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215528" parent="Blocks" unique_id=2096367338 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72169" parent="Blocks" unique_id=444567742 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215529" parent="Blocks" unique_id=513453848 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72170" parent="Blocks" unique_id=1788724935 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215530" parent="Blocks" unique_id=1179279437 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 1)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72171" parent="Blocks" unique_id=1301625461 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215531" parent="Blocks" unique_id=488279862 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 2)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72172" parent="Blocks" unique_id=1321599417 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215532" parent="Blocks" unique_id=571204774 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 3)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72173" parent="Blocks" unique_id=127630195 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215533" parent="Blocks" unique_id=1222800617 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 4)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72174" parent="Blocks" unique_id=1049803004 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215534" parent="Blocks" unique_id=889030015 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 5)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72175" parent="Blocks" unique_id=291800913 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215535" parent="Blocks" unique_id=1946442469 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 6)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72176" parent="Blocks" unique_id=963161865 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215536" parent="Blocks" unique_id=368961448 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 7)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72177" parent="Blocks" unique_id=1230691914 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215537" parent="Blocks" unique_id=1399356243 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 8)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72178" parent="Blocks" unique_id=1302255298 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215538" parent="Blocks" unique_id=1489456164 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 9)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72179" parent="Blocks" unique_id=718598514 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215539" parent="Blocks" unique_id=849932557 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215540" parent="Blocks" unique_id=1410874880 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215541" parent="Blocks" unique_id=1907391536 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215542" parent="Blocks" unique_id=505094962 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215543" parent="Blocks" unique_id=1014602345 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215544" parent="Blocks" unique_id=452408341 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 1, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72180" parent="Blocks" unique_id=1856612126 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215545" parent="Blocks" unique_id=48704681 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72181" parent="Blocks" unique_id=1907723030 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215546" parent="Blocks" unique_id=1932396166 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 3, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72182" parent="Blocks" unique_id=980728887 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215547" parent="Blocks" unique_id=1360600229 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 4, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72183" parent="Blocks" unique_id=65364584 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215548" parent="Blocks" unique_id=728364967 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72184" parent="Blocks" unique_id=2026658908 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215549" parent="Blocks" unique_id=1177733648 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 1)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72185" parent="Blocks" unique_id=152513447 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215550" parent="Blocks" unique_id=1367302631 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 2)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72186" parent="Blocks" unique_id=1999973595 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215551" parent="Blocks" unique_id=445658561 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 3)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72187" parent="Blocks" unique_id=320655275 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215552" parent="Blocks" unique_id=153619824 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 4)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72188" parent="Blocks" unique_id=1020817930 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215553" parent="Blocks" unique_id=949587776 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 5)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72189" parent="Blocks" unique_id=1418678436 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215554" parent="Blocks" unique_id=1053370507 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 6)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72190" parent="Blocks" unique_id=104617224 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215555" parent="Blocks" unique_id=1285455059 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 7)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72191" parent="Blocks" unique_id=1852186771 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215556" parent="Blocks" unique_id=996931941 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 8)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72192" parent="Blocks" unique_id=1952610724 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215557" parent="Blocks" unique_id=539855210 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 9)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72193" parent="Blocks" unique_id=1917019077 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215558" parent="Blocks" unique_id=1242407891 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215559" parent="Blocks" unique_id=282229009 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215560" parent="Blocks" unique_id=952630072 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215561" parent="Blocks" unique_id=2008333682 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215562" parent="Blocks" unique_id=707337523 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215563" parent="Blocks" unique_id=2116318332 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 1, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72194" parent="Blocks" unique_id=204490336 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215564" parent="Blocks" unique_id=1585459135 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 2, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72195" parent="Blocks" unique_id=464904468 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215565" parent="Blocks" unique_id=943347205 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 3, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72196" parent="Blocks" unique_id=620232264 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215566" parent="Blocks" unique_id=1932363362 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 4, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72197" parent="Blocks" unique_id=136415837 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215567" parent="Blocks" unique_id=814358123 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72198" parent="Blocks" unique_id=1727642254 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215568" parent="Blocks" unique_id=1583664958 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 1)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72199" parent="Blocks" unique_id=1043906209 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215569" parent="Blocks" unique_id=1240595611 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 2)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72200" parent="Blocks" unique_id=397814934 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215570" parent="Blocks" unique_id=516101926 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 3)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72201" parent="Blocks" unique_id=1504534139 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215571" parent="Blocks" unique_id=2047432407 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 4)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72202" parent="Blocks" unique_id=1092827552 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215572" parent="Blocks" unique_id=787256466 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 5)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72203" parent="Blocks" unique_id=434559423 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215573" parent="Blocks" unique_id=150561956 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 6)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72204" parent="Blocks" unique_id=1212119167 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215574" parent="Blocks" unique_id=478439796 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 7)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72205" parent="Blocks" unique_id=610521573 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215575" parent="Blocks" unique_id=125756875 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 8)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72206" parent="Blocks" unique_id=692127790 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215576" parent="Blocks" unique_id=911302210 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 9)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72207" parent="Blocks" unique_id=1417465280 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215577" parent="Blocks" unique_id=780852244 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215578" parent="Blocks" unique_id=1964121924 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215579" parent="Blocks" unique_id=729985560 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215580" parent="Blocks" unique_id=430125901 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215581" parent="Blocks" unique_id=1026310105 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215582" parent="Blocks" unique_id=541179567 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 1, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72208" parent="Blocks" unique_id=2124308355 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215583" parent="Blocks" unique_id=271236634 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 2, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72209" parent="Blocks" unique_id=989365768 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215584" parent="Blocks" unique_id=1402906114 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 3, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72210" parent="Blocks" unique_id=403208106 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215585" parent="Blocks" unique_id=507228368 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 4, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72211" parent="Blocks" unique_id=1458638458 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215586" parent="Blocks" unique_id=1406243839 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72212" parent="Blocks" unique_id=1250983902 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215587" parent="Blocks" unique_id=1810399249 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 1)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72213" parent="Blocks" unique_id=1502659684 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215588" parent="Blocks" unique_id=1830098402 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 2)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72214" parent="Blocks" unique_id=479791849 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215589" parent="Blocks" unique_id=737017795 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 3)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72215" parent="Blocks" unique_id=625875973 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215590" parent="Blocks" unique_id=589769651 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 4)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72216" parent="Blocks" unique_id=933928934 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215591" parent="Blocks" unique_id=706397082 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 5)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72217" parent="Blocks" unique_id=1868200578 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215592" parent="Blocks" unique_id=1676300229 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 6)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72218" parent="Blocks" unique_id=373206775 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215593" parent="Blocks" unique_id=779117262 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 7)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72219" parent="Blocks" unique_id=1980660317 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215594" parent="Blocks" unique_id=2078469335 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 8)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72220" parent="Blocks" unique_id=4987549 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215595" parent="Blocks" unique_id=486631194 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 9)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72221" parent="Blocks" unique_id=1640577912 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215596" parent="Blocks" unique_id=1476600956 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215597" parent="Blocks" unique_id=2022212824 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215598" parent="Blocks" unique_id=1431620370 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215599" parent="Blocks" unique_id=173056239 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215600" parent="Blocks" unique_id=1091825371 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215601" parent="Blocks" unique_id=1337169858 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 1, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72222" parent="Blocks" unique_id=1728982276 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215602" parent="Blocks" unique_id=593628222 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 2, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72223" parent="Blocks" unique_id=1075517405 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215603" parent="Blocks" unique_id=1293980895 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 3, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
-[node name="@StaticBody3D@72224" parent="Blocks" unique_id=1566889400 instance=ExtResource("3_jhpvg")]
+[node name="@StaticBody3D@215604" parent="Blocks" unique_id=353426374 instance=ExtResource("3_jhpvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215605" parent="Blocks" unique_id=1952054616 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215606" parent="Blocks" unique_id=840432369 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 1)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215607" parent="Blocks" unique_id=1191483578 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 2)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215608" parent="Blocks" unique_id=1732302345 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 3)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215609" parent="Blocks" unique_id=1061500590 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 4)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215610" parent="Blocks" unique_id=492594969 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 5)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215611" parent="Blocks" unique_id=535626549 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 6)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215612" parent="Blocks" unique_id=1373424810 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 7)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215613" parent="Blocks" unique_id=1750208439 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 8)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215614" parent="Blocks" unique_id=156730722 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 9)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215615" parent="Blocks" unique_id=945261626 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215616" parent="Blocks" unique_id=1819712425 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215617" parent="Blocks" unique_id=6222189 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215618" parent="Blocks" unique_id=14635486 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215619" parent="Blocks" unique_id=1237605324 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215620" parent="Blocks" unique_id=493526458 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 1, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215621" parent="Blocks" unique_id=1785881598 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215622" parent="Blocks" unique_id=708874308 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 3, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215623" parent="Blocks" unique_id=1336518363 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 4, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215624" parent="Blocks" unique_id=729471910 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215625" parent="Blocks" unique_id=1698241981 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 1)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215626" parent="Blocks" unique_id=1429420765 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 2)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215627" parent="Blocks" unique_id=18480964 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 3)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215628" parent="Blocks" unique_id=533799540 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 4)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215629" parent="Blocks" unique_id=2033832004 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 5)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215630" parent="Blocks" unique_id=299352460 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 6)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215631" parent="Blocks" unique_id=1755057071 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 7)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215632" parent="Blocks" unique_id=982614111 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 8)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215633" parent="Blocks" unique_id=252497298 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 9)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215634" parent="Blocks" unique_id=274176601 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215635" parent="Blocks" unique_id=1060928429 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215636" parent="Blocks" unique_id=424721888 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215637" parent="Blocks" unique_id=382673681 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215638" parent="Blocks" unique_id=1417088825 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215639" parent="Blocks" unique_id=2072846411 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 1, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215640" parent="Blocks" unique_id=1421089216 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 2, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215641" parent="Blocks" unique_id=1056977892 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 3, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215642" parent="Blocks" unique_id=1726030499 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 4, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215643" parent="Blocks" unique_id=1399234366 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215644" parent="Blocks" unique_id=1819710865 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 1)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215645" parent="Blocks" unique_id=1065826208 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 2)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215646" parent="Blocks" unique_id=67480034 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 3)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215647" parent="Blocks" unique_id=1574322309 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 4)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215648" parent="Blocks" unique_id=1108501143 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 5)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215649" parent="Blocks" unique_id=2069058970 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 6)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215650" parent="Blocks" unique_id=1544437695 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 7)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215651" parent="Blocks" unique_id=3561007 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 8)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215652" parent="Blocks" unique_id=344846602 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 9)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215653" parent="Blocks" unique_id=22314692 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215654" parent="Blocks" unique_id=1657365466 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215655" parent="Blocks" unique_id=144062084 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215656" parent="Blocks" unique_id=1523027759 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215657" parent="Blocks" unique_id=77317730 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215658" parent="Blocks" unique_id=1833527109 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215659" parent="Blocks" unique_id=266251540 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 2, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215660" parent="Blocks" unique_id=753174025 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 3, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215661" parent="Blocks" unique_id=89919375 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 4, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215662" parent="Blocks" unique_id=1990394720 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215663" parent="Blocks" unique_id=343054337 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 1)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215664" parent="Blocks" unique_id=309465276 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 2)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215665" parent="Blocks" unique_id=1574783840 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 3)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215666" parent="Blocks" unique_id=1962944898 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 4)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215667" parent="Blocks" unique_id=576951149 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 5)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215668" parent="Blocks" unique_id=2066815089 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 6)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215669" parent="Blocks" unique_id=1329341209 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 7)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215670" parent="Blocks" unique_id=808538078 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 8)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215671" parent="Blocks" unique_id=1791172181 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 9)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215672" parent="Blocks" unique_id=54393483 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215673" parent="Blocks" unique_id=782132178 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215674" parent="Blocks" unique_id=1066549832 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215675" parent="Blocks" unique_id=107997713 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215676" parent="Blocks" unique_id=1498331217 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215677" parent="Blocks" unique_id=707469383 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 1, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215678" parent="Blocks" unique_id=1355310393 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 2, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215679" parent="Blocks" unique_id=2059419241 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 3, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215680" parent="Blocks" unique_id=1819084317 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 4, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215681" parent="Blocks" unique_id=1355914312 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215682" parent="Blocks" unique_id=738498397 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 1)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215683" parent="Blocks" unique_id=2079351966 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 2)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215684" parent="Blocks" unique_id=1018909109 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 3)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215685" parent="Blocks" unique_id=2008427380 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 4)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215686" parent="Blocks" unique_id=657422555 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 5)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215687" parent="Blocks" unique_id=1350706142 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 6)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215688" parent="Blocks" unique_id=1010779874 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 7)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215689" parent="Blocks" unique_id=1452909228 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 8)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215690" parent="Blocks" unique_id=337122272 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 9)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215691" parent="Blocks" unique_id=451195661 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 10)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215692" parent="Blocks" unique_id=662380790 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 11)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215693" parent="Blocks" unique_id=306380362 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 12)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215694" parent="Blocks" unique_id=1542154811 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 13)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215695" parent="Blocks" unique_id=600366476 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 14)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215696" parent="Blocks" unique_id=1932519257 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 1, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215697" parent="Blocks" unique_id=40387945 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215698" parent="Blocks" unique_id=2075592553 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 3, 0)
+physics_material_override = SubResource("PhysicsMaterial_b2ksm")
+
+[node name="@StaticBody3D@215699" parent="Blocks" unique_id=310633628 instance=ExtResource("3_jhpvg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 4, 0)
 physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
 [node name="SpawnPoint" type="Node3D" parent="." unique_id=1827310172]
@@ -809,6 +1469,7 @@ transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 4.745676, 1, 8.513952)
 
 [node name="Shop_item" parent="." unique_id=89450945 instance=ExtResource("8_gmn08")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.727331, 1.000001, 2.197484)
+visual_size = 0.74
 
 [node name="Shop_item2" parent="." unique_id=898320305 instance=ExtResource("8_gmn08")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.723297, 1, 2.1693153)

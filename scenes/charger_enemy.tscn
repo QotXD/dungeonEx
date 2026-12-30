@@ -8,7 +8,7 @@ albedo_color = Color(1, 0.37269825, 0, 1)
 
 [sub_resource type="PrismMesh" id="PrismMesh_7p1mj"]
 
-[node name="Enemy" unique_id=712027545 instance=ExtResource("1_efnuu")]
+[node name="Enemy" unique_id=712027545 groups=["enemy"] instance=ExtResource("1_efnuu")]
 script = ExtResource("2_rvwg5")
 trigger_range = 5.0
 windup_time = 0.6

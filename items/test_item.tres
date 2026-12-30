@@ -5,8 +5,8 @@
 
 [resource]
 script = ExtResource("1_j6h3p")
-item_name = "Test"
+item_name = "Firrate"
 icon = ExtResource("1_naakv")
-stat = 3
-amount = 2.0
+stat = 2
+amount = 5.0
 metadata/_custom_type_script = "uid://bmw0nsps4mmx3"

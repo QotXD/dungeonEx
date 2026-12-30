@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://c6cjw20jpetax" path="res://background.jpg" id="3_ryrav"]
 [ext_resource type="PackedScene" uid="uid://bcuwc7p8hxtvj" path="res://areas/area.tscn" id="4_fc0e3"]
 [ext_resource type="Script" uid="uid://dgv4862ynu57j" path="res://scripts/camera_3d.gd" id="5_ryrav"]
+[ext_resource type="Shader" uid="uid://d1ndco7wrw7h0" path="res://background.gdshader" id="6_j5wjh"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ryrav"]
 sky_top_color = Color(0.2192725, 0.44128796, 0.77923805, 1)
@@ -22,6 +23,21 @@ process_mode = 3
 background_mode = 2
 sky = SubResource("Sky_2r0jt")
 sky_rotation = Vector3(-0.17453292, -1.5812683, -0.17453292)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_eow3j"]
+render_priority = 0
+shader = ExtResource("6_j5wjh")
+shader_parameter/spin_rotation_speed = -6.32
+shader_parameter/move_speed = 4.0
+shader_parameter/offset = Vector2(0, 0)
+shader_parameter/colour_1 = Color(0.69324046, 0.27508387, 0.87058824, 1)
+shader_parameter/colour_2 = Color(0.09803922, 0.9411765, 0.7058824, 1)
+shader_parameter/colour_3 = Color(0.023928458, 0.053807814, 0.05045287, 1)
+shader_parameter/contrast = 1.96
+shader_parameter/lighting = 0.4
+shader_parameter/spin_amount = 0.05
+shader_parameter/pixel_filter = 738.69
+shader_parameter/is_rotating = false
 
 [sub_resource type="LabelSettings" id="LabelSettings_j5wjh"]
 outline_size = 2
@@ -92,9 +108,31 @@ directional_shadow_mode = 0
 [node name="WorldEnvironment" type="WorldEnvironment" parent="SubViewportContainer/SubViewport/World" unique_id=1295257602]
 environment = SubResource("Environment_bhunq")
 
-[node name="Background" type="Sprite3D" parent="SubViewportContainer/SubViewport/World" unique_id=1948378142]
-transform = Transform3D(9.1925335, -4.4242535, 6.318489, 0, 9.829824, 6.8829174, -7.713451, -5.2726207, 7.530082, -20, -20, -20)
+[node name="BgLeft" type="Sprite3D" parent="SubViewportContainer/SubViewport/World" unique_id=1948378142]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -0.5337868, 5.886878, 8.230968)
+material_override = SubResource("ShaderMaterial_eow3j")
+double_sided = false
 texture = ExtResource("3_ryrav")
+hframes = 2
+vframes = 2
+
+[node name="BgRight" type="Sprite3D" parent="SubViewportContainer/SubViewport/World" unique_id=841526142]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 8.375416, 5.8996344, -0.6721616)
+material_override = SubResource("ShaderMaterial_eow3j")
+double_sided = false
+texture = ExtResource("3_ryrav")
+hframes = 2
+vframes = 2
+frame = 1
+
+[node name="BgBot" type="Sprite3D" parent="SubViewportContainer/SubViewport/World" unique_id=1699700556]
+transform = Transform3D(-4.371139e-07, -10, -4.371139e-07, 0, -4.371139e-07, 10, -10, 4.371139e-07, 1.9106854e-14, 8.594326, -0.48305416, 8.463778)
+material_override = SubResource("ShaderMaterial_eow3j")
+double_sided = false
+texture = ExtResource("3_ryrav")
+hframes = 2
+vframes = 2
+frame = 2
 
 [node name="Entities" type="Node3D" parent="SubViewportContainer/SubViewport/World" unique_id=1889636610]
 

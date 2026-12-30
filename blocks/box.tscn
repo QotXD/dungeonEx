@@ -1,22 +1,44 @@
 [gd_scene format=3 uid="uid://dyo8wr84kfq6f"]
 
 [ext_resource type="Script" uid="uid://dydwpigsrwmqh" path="res://scripts/box.gd" id="1_1s18p"]
+[ext_resource type="Texture2D" uid="uid://bba5nx20xfwbb" path="res://sprites/box.png" id="2_pin3t"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_lec1x"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pin3t"]
+render_priority = 1
+transparency = 1
+shading_mode = 0
+grow = true
+grow_amount = 0.075
+stencil_mode = 3
+stencil_flags = 1
+stencil_compare = 5
+metadata/_stencil_owned = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lec1x"]
+next_pass = SubResource("StandardMaterial3D_pin3t")
+diffuse_mode = 3
+specular_mode = 1
 albedo_color = Color(0.7144973, 0.4145875, 5.7756904e-07, 1)
+albedo_texture = ExtResource("2_pin3t")
+uv1_scale = Vector3(3, 2, 1)
+texture_filter = 0
+stencil_mode = 1
+stencil_flags = 2
+stencil_color = Color(1, 1, 1, 1)
+stencil_outline_thickness = 0.075
 
 [sub_resource type="BoxMesh" id="BoxMesh_bhunq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lec1x"]
 
 [node name="BreakableBox" type="StaticBody3D" unique_id=1047809777]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
 collision_mask = 8
 script = ExtResource("1_1s18p")
 
-[node name="BoxShape3D" type="CollisionShape3D" parent="." unique_id=27582853]
-shape = SubResource("BoxShape3D_lec1x")
-
 [node name="BoxMesh" type="MeshInstance3D" parent="." unique_id=1001995091]
 material_override = SubResource("StandardMaterial3D_lec1x")
 mesh = SubResource("BoxMesh_bhunq")
+
+[node name="BoxShape3D" type="CollisionShape3D" parent="." unique_id=27582853]
+shape = SubResource("BoxShape3D_lec1x")

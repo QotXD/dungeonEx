@@ -2,23 +2,41 @@
 
 [ext_resource type="Script" uid="uid://dgy6j4nwftack" path="res://scripts/pickup_health.gd" id="1_iem78"]
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_bhunq"]
-
 [sub_resource type="SphereMesh" id="SphereMesh_bhunq"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_riqys"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xbi4q"]
+render_priority = 1
+transparency = 1
+shading_mode = 0
 albedo_color = Color(1, 0, 0, 1)
+grow = true
+grow_amount = 0.075
+stencil_mode = 3
+stencil_flags = 1
+stencil_compare = 5
+metadata/_stencil_owned = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_riqys"]
+next_pass = SubResource("StandardMaterial3D_xbi4q")
+albedo_color = Color(1, 0, 0, 1)
+stencil_mode = 1
+stencil_flags = 2
+stencil_color = Color(1, 0, 0, 1)
+stencil_outline_thickness = 0.075
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_bhunq"]
 
 [node name="pickup_health" type="Area3D" unique_id=157783545]
 transform = Transform3D(0.755, 0, 0, 0, 0.755, 0, 0, 0, 0.755, 0, 0, 0)
 collision_mask = 16
 script = ExtResource("1_iem78")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=801590786]
-shape = SubResource("SphereShape3D_bhunq")
-
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1072368689]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0)
 mesh = SubResource("SphereMesh_bhunq")
 surface_material_override/0 = SubResource("StandardMaterial3D_riqys")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=801590786]
+shape = SubResource("SphereShape3D_bhunq")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

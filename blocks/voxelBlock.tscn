@@ -1,10 +1,18 @@
 [gd_scene format=3 uid="uid://qk1y6qp8x7sb"]
 
+[ext_resource type="Shader" uid="uid://ctchkyovcb2d3" path="res://voxelBlock.gdshader" id="1_2v5ey"]
+[ext_resource type="Texture2D" uid="uid://bdoucpfhddy4b" path="res://sprites/brick.png" id="1_ewfib"]
+
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_b2ksm"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_bhunq"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ewfib"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hluks"]
+render_priority = 0
+shader = ExtResource("1_2v5ey")
+shader_parameter/albedo_texture = ExtResource("1_ewfib")
+shader_parameter/tint_color = Color(1, 1, 1, 1)
+shader_parameter/tiles_per_unit = 1.0
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_4dsa2"]
 
@@ -13,7 +21,7 @@ physics_material_override = SubResource("PhysicsMaterial_b2ksm")
 
 [node name="BoxMesh" type="MeshInstance3D" parent="." unique_id=601585240]
 mesh = SubResource("BoxMesh_bhunq")
-surface_material_override/0 = SubResource("StandardMaterial3D_ewfib")
+surface_material_override/0 = SubResource("ShaderMaterial_hluks")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=405832004]
 shape = SubResource("BoxShape3D_4dsa2")

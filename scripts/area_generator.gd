@@ -20,9 +20,9 @@ func _ready():
 #MAP BLOCKS
 func build_room():
 	voxel_data = []
-	var width = 10
+	var width = 15
 	var height = 5
-	var depth = 10
+	var depth = 15
 	
 	for x in range(width):
 		voxel_data.append([])
@@ -50,5 +50,12 @@ func generate_blocks():
 					continue
 				var block = voxel_block.instantiate()
 				add_child(block)
-				block.owner = get_tree().edited_scene_root
+				if Engine.is_editor_hint():
+					block.owner = get_tree().edited_scene_root
 				block.position = Vector3(x, y, z)
+				
+				# Apply slight color variance (-0.05 to +0.05 brightness)
+				var mesh: MeshInstance3D = block if block is MeshInstance3D else block.find_child("*", true, false)
+				if mesh and mesh is MeshInstance3D:
+					var shade := randf_range(0.1, 1.0)
+					mesh.set_instance_shader_parameter("color_tint", Vector3(shade, shade, shade))
