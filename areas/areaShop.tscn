@@ -7,7 +7,6 @@
 [ext_resource type="PackedScene" uid="uid://dyo8wr84kfq6f" path="res://blocks/box.tscn" id="6_4mdnk"]
 [ext_resource type="PackedScene" uid="uid://h8hfryihgh6g" path="res://scenes/pickup_coin.tscn" id="7_01ue3"]
 [ext_resource type="PackedScene" uid="uid://bgkday2p7muk" path="res://scenes/shop_item.tscn" id="8_gmn08"]
-[ext_resource type="PackedScene" uid="uid://d7xf6cyb488y" path="res://scenes/pickup_health.tscn" id="8_sxmwy"]
 [ext_resource type="Resource" uid="uid://5ncebvjkd2sd" path="res://items/test_item2.tres" id="9_jhpvg"]
 [ext_resource type="Resource" uid="uid://6qnxy1esuv3l" path="res://items/test_item3.tres" id="10_leeqp"]
 
@@ -32,7 +31,7 @@ flip_faces = true
 albedo_color = Color(0.85882354, 0.29803923, 0, 1)
 subsurf_scatter_transmittance_color = Color(0.85882354, 0.101960786, 0, 1)
 
-[node name="Area" type="Node3D" unique_id=2140720733]
+[node name="Area" type="Node3D" unique_id=2140720733 groups=["no_modifiers"]]
 script = ExtResource("1_gmn08")
 next_area_path = "res://areas/area.tscn"
 
@@ -1436,18 +1435,12 @@ surface_material_override/0 = SubResource("StandardMaterial3D_6f8o3")
 
 [node name="BreakableBox" parent="." unique_id=1047809777 instance=ExtResource("6_4mdnk")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 5.716225, 0.7499995, 8.953578)
-coin_scene = ExtResource("7_01ue3")
-health_scene = ExtResource("8_sxmwy")
 
 [node name="BreakableBox2" parent="." unique_id=344586410 instance=ExtResource("6_4mdnk")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 6.5653453, 0.80308723, 8.983557)
-coin_scene = ExtResource("7_01ue3")
-health_scene = ExtResource("8_sxmwy")
 
 [node name="BreakableBox3" parent="." unique_id=2120675094 instance=ExtResource("6_4mdnk")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 7.38711, 0.85039186, 9.0530405)
-coin_scene = ExtResource("7_01ue3")
-health_scene = ExtResource("8_sxmwy")
 
 [node name="pickup_coin" parent="." unique_id=1464220232 instance=ExtResource("7_01ue3")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 2.5994205, 1, 8.418467)

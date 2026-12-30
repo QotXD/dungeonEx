@@ -23,6 +23,8 @@ func _physics_process(delta: float) -> void:
 
 	if player and is_instance_valid(player):
 		_move(delta)
+		velocity.x *= RoomRules.enemy_speed_mult
+		velocity.z *= RoomRules.enemy_speed_mult
 	else:
 		velocity.x = 0
 		velocity.z = 0

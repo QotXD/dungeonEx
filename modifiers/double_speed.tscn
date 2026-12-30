@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bktd6lxnutoo8"]
+
+[ext_resource type="Script" uid="uid://0ja80hnw265r" path="res://modifiers/double_speed.gd" id="1_5fcka"]
+
+[node name="DOUBLE SPEED" type="Node" unique_id=313352822]
+script = ExtResource("1_5fcka")
+display_name = "DOUBLE TIME"

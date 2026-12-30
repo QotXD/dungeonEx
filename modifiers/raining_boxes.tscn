@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cqnx7epbwuy0y"]
+
+[ext_resource type="Script" uid="uid://2g2dwqtrgm7w" path="res://modifiers/raining_boxes.gd" id="1_71gg2"]
+[ext_resource type="PackedScene" uid="uid://32v6l7eld0m0" path="res://modifiers/falling_box.tscn" id="2_yjvsl"]
+
+[node name="RAINING BOXES" type="Node" unique_id=628384723]
+script = ExtResource("1_71gg2")
+box_scene = ExtResource("2_yjvsl")
+display_name = "BOX RAIN"

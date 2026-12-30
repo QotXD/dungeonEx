@@ -4,10 +4,13 @@
 [ext_resource type="PackedScene" uid="uid://cxhhd5vvm8xis" path="res://scenes/player.tscn" id="2_e2o6t"]
 [ext_resource type="PackedScene" uid="uid://djjlxf44nn855" path="res://areas/areaShop.tscn" id="2_eow3j"]
 [ext_resource type="Script" uid="uid://c3743wj21xl7e" path="res://scripts/player.gd" id="3_feb5d"]
+[ext_resource type="PackedScene" uid="uid://bktd6lxnutoo8" path="res://modifiers/double_speed.tscn" id="3_hve3p"]
 [ext_resource type="Texture2D" uid="uid://c6cjw20jpetax" path="res://background.jpg" id="3_ryrav"]
 [ext_resource type="PackedScene" uid="uid://bcuwc7p8hxtvj" path="res://areas/area.tscn" id="4_fc0e3"]
+[ext_resource type="PackedScene" uid="uid://cqnx7epbwuy0y" path="res://modifiers/raining_boxes.tscn" id="4_mfdv2"]
 [ext_resource type="Script" uid="uid://dgv4862ynu57j" path="res://scripts/camera_3d.gd" id="5_ryrav"]
 [ext_resource type="Shader" uid="uid://d1ndco7wrw7h0" path="res://background.gdshader" id="6_j5wjh"]
+[ext_resource type="Script" uid="uid://buknege22q1fc" path="res://RoomMod.gd" id="11_mfdv2"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ryrav"]
 sky_top_color = Color(0.2192725, 0.44128796, 0.77923805, 1)
@@ -45,6 +48,14 @@ outline_color = Color(1, 0, 0, 1)
 shadow_size = 10
 shadow_color = Color(1, 0, 0, 0)
 
+[sub_resource type="LabelSettings" id="LabelSettings_mfdv2"]
+font_size = 28
+outline_size = 8
+outline_color = Color(0.33688122, 0.8738322, 1, 1)
+shadow_size = 12
+shadow_color = Color(1, 0, 0, 1)
+shadow_offset = Vector2(2, 2)
+
 [node name="Game" type="Node3D" unique_id=1480745105]
 
 [node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=625054243]
@@ -64,12 +75,12 @@ render_target_update_mode = 4
 [node name="World" type="Node3D" parent="SubViewportContainer/SubViewport" unique_id=1632707128 groups=["world"]]
 script = ExtResource("1_fc0e3")
 starting_area = ExtResource("2_eow3j")
+modifiers = Array[PackedScene]([ExtResource("3_hve3p"), ExtResource("4_mfdv2")])
+modifier_chance = 1.0
 
 [node name="Player" parent="SubViewportContainer/SubViewport/World" unique_id=2107791308 groups=["player"] instance=ExtResource("2_e2o6t")]
 disable_mode = 1
 script = ExtResource("3_feb5d")
-iframe_duration = null
-knockback_decay = null
 
 [node name="Camera3D" type="Camera3D" parent="SubViewportContainer/SubViewport/World/Player" unique_id=490602329]
 transform = Transform3D(0.70090973, -0.388464, 0.59818166, 0, 0.8386704, 0.5446393, -0.71325004, -0.38174298, 0.5878322, 20, 17.5, 20)
@@ -150,3 +161,16 @@ text = "You Died - Press R to Retry"
 label_settings = SubResource("LabelSettings_j5wjh")
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="UI" type="CanvasLayer" parent="SubViewportContainer/SubViewport" unique_id=1677457121]
+
+[node name="RoomModLabel" type="Label" parent="SubViewportContainer/SubViewport/UI" unique_id=616477562 groups=["hud"]]
+visible = false
+offset_left = 95.0
+offset_right = 491.17224
+offset_bottom = 79.0
+text = "test"
+label_settings = SubResource("LabelSettings_mfdv2")
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("11_mfdv2")
